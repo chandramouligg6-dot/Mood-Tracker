@@ -1,0 +1,40 @@
+.stats-card {
+  background: rgba(255,255,240,0.8);
+  border-radius: 1.5rem;
+  padding: 1.2rem;
+  margin-top: 1rem;
+}
+
+.stats-card h3 {
+  color: #4a2e2e;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #c97e4a;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  color: #7a5a4e;
+  text-transform: uppercase;
+}
+
+.empty-stats {
+  color: #b98f76;
+  font-style: italic;
+}
